@@ -1,0 +1,38 @@
+# ==== Bog'liqliklar ====
+node_modules/
+frontend/node_modules/
+
+# ==== Maxfiy ma'lumotlar (HECH QACHON commit qilinmasin) ====
+.env
+.env.local
+.env.*.local
+frontend/.env
+frontend/.env.local
+
+# ==== Build chiqishlari ====
+dist/
+build/
+frontend/dist/
+frontend/build/
+
+# ==== Loglar ====
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# ==== Vaqtinchalik/tizim fayllari ====
+.DS_Store
+Thumbs.db
+*.swp
+
+# ==== Muharrir sozlamalari (shaxsiy) ====
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# ==== Test/coverage ====
+coverage/
+
+# ==== Vite keshi ====
+frontend/.vite/
